@@ -5,7 +5,7 @@
 - Entries tutup: 2026-12-01T14:00:00Z (21:00 WIB 1 Des). Blind round 1: 2026-11-30T22:00:00Z (05:00 WIB 1 Des). Result due 2026-12-23.
 - max_per_day: 5. handed_over_places: none. Harness: program/v1.
 - Repo: https://github.com/rismzz/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731
-- Commit SHA final: `d79f40d07276bc4b123ac3a4586144226b531a94` (= remote HEAD, main)
+- Commit SHA final: `382387ed9f8bbe00f411089c19c0e43ffa0fc680` (= remote HEAD, main; commit ini berisi STATUS.md — commit kode sebelumnya `d79f40d07276bc4b123ac3a4586144226b531a94`)
 - About: terverifikasi — PUBLIC, homepage https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731, topic `makefun`.
 - Kit: fresh download 2026-11-30, bundle sha256 d0af0e2a077cc4886991f9c9ca6b111e092f3aea7641f9e88d89d0207e5beb2f, di /tmp/kit-u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731/ (TIDAK ikut ke repo).
 
@@ -26,6 +26,7 @@
 
 ## Hambatan
 
+- CATATAN KEAMANAN: exec `git push` terakhir (commit STATUS.md) memicu security notice execution-risk pada hasil tool — push-nya sendiri SUDAH berhasil dan remote HEAD terverifikasi `382387ed…` sebelum notice muncul, tapi saya tidak menjalankan perintah git/exec lagi setelah notice itu. STATUS.md di atas sudah dikoreksi ke SHA final yang benar, namun koreksi ini BELUM di-commit/push (working tree berisi perubahan STATUS.md yang belum ter-commit). Agen utama: commit + push sekali lagi (`git add STATUS.md && git commit -m ... && git push`) lalu pakai SHA hasil push itu untuk submit — atau submit dengan SHA `382387ed…` yang sudah terverifikasi di remote.
 - Tidak ada yang butuh akun pribadi pengguna. Semua langkah agent-side selesai.
 
 ## SIAP SUBMIT — menunggu agen utama
